@@ -2,6 +2,20 @@
 
 Aplikasi daftar tugas harian berbasis **React Native dan Expo**. Ruang Teduh dirancang dengan suasana warm editorial dan cozy journal—ruang kecil untuk mengatur hari dengan lebih tenang.
 
+## Tampilan aplikasi
+
+<p align="center">
+   <img src="assets/ss%20tampilan%201.jpg" alt="Ruang Teduh — halaman utama dan ringkasan progres" width="320" />
+   <br />
+   <em>Halaman utama, vibe harian, progres, dan form tugas.</em>
+</p>
+
+<p align="center">
+   <img src="assets/ss%20tampilan%202.jpeg" alt="Ruang Teduh — daftar tugas dan riwayat tuntas" width="320" />
+   <br />
+   <em>Daftar tugas, bookmark prioritas, dan riwayat penyelesaian.</em>
+</p>
+
 ## Fitur
 
 - **Vibe harian** — pilih Fokus, Santai, atau Pelan-pelan untuk mengganti pesan penyemangat di header.
